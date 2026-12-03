@@ -10,7 +10,7 @@ find_package(spdlog CONFIG REQUIRED)
 add_library(dummy_cs_project SHARED DummyCSFile.cs)
 set_target_properties(dummy_cs_project PROPERTIES
 	LINKER_LANGUAGE CSharp
-	VS_PACKAGE_REFERENCES "OMODFramework_2.2.2;OMODFramework.Scripting_2.2.2;RtfPipe_1.0.7388.1242"
+	VS_PACKAGE_REFERENCES "OMODFramework_2.2.2;OMODFramework.Scripting_2.2.2;RtfPipe_2.0.7677.4303"
 )
 
 # Only dummy_cs_project uses NuGet (via VS_PACKAGE_REFERENCES above); installer_omod
