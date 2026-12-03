@@ -2,7 +2,7 @@
 cmake_minimum_required(VERSION 3.18)
 
 # set globally as Nuget gets confused about ZERO_CHECK, ALL_BUILD and INSTALL otherwise
-set(CMAKE_DOTNET_TARGET_FRAMEWORK_VERSION "v4.8")
+set(CMAKE_DOTNET_TARGET_FRAMEWORK_VERSION "v4.8.1")
 
 project(installer_omod LANGUAGES CXX CSharp)
 
